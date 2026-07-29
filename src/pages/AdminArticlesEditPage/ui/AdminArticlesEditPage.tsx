@@ -174,6 +174,7 @@ export const AdminArticlesEditPage = ({articleId}: IAdminArticlesEditPage) => {
     };
 
 
+
     return (
         <div className={styles.page}>
             <Header/>
@@ -240,3 +241,4 @@ export const AdminArticlesEditPage = ({articleId}: IAdminArticlesEditPage) => {
         </div>
     );
 }
+
