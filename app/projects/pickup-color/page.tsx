@@ -2,23 +2,34 @@ import {Metadata} from "next";
 import {PickupColorPage} from "@/pages";
 
 export const metadata: Metadata = {
-    title: "Pickup Color — онлайн-палитра цветов и подбор оттенков",
+    title: "Pickup Color — удобный выбор цвета из изображения | Webcos",
     description:
-        "Pickup Color — бесплатный онлайн-инструмент для выбора, сохранения и работы с цветовыми палитрами. Подходит для дизайнеров и frontend-разработчиков.",
+        "Pickup Color — инструмент для точного выбора цвета из любого изображения. Поддержка HEX и RGBA, зум, лупа, история цветов, Drag & Drop, Ctrl+V и работа на любых устройствах.",
 
     openGraph: {
-        title: "Pickup Color — подбор цветов и палитр",
+        title: "Pickup Color — выбрать цвет из изображения",
         description:
-            "Удобный сервис для работы с цветами: создавайте палитры, подбирайте оттенки и используйте их в своих проектах.",
+            "Выбирайте любой цвет из изображения с высокой точностью. Зум, лупа, HEX/RGBA, история цветов и удобная работа на ПК и мобильных устройствах.",
         url: "https://webcos.ru/projects/pickup-color",
         type: "website",
     },
+
+    keywords: [
+        "выбрать цвет из изображения",
+        "пипетка онлайн",
+        "color picker",
+        "eyedropper",
+        "HEX",
+        "RGBA",
+        "определить цвет",
+        "палитра изображения",
+        "цвет из картинки",
+    ],
 
     alternates: {
         canonical: "https://webcos.ru/projects/pickup-color",
     },
 };
-
 export default function PickupColor() {
     return (
         <PickupColorPage/>
