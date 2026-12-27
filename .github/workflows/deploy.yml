@@ -29,7 +29,7 @@ jobs:
         with:
           context: .
           push: 'true'
-          tags: ghcr.io/${{ github.repository }}-frontend:${{ github.sha }}
+          tags: ghcr.io/w3breactor/webcos-frontend:${{ github.sha }}
           build-args: |
             NEXT_PUBLIC_HOST=${{ vars.NEXT_PUBLIC_HOST }}            
             NEXT_PUBLIC_YANDEX_METRIKA_ID=${{ vars.NEXT_PUBLIC_YANDEX_METRIKA_ID }}
