@@ -1,5 +1,4 @@
-import type { NextConfig } from "next";
-import path from "path";
+import type {NextConfig} from "next";
 
 const nextConfig: NextConfig = {
     /* config options here */
@@ -40,10 +39,10 @@ const nextConfig: NextConfig = {
 
 
         ],
-
+        unoptimized: true,
         domains: ['localhost, via.placeholder.com', 'logicmojo.com', 'chezasite.com', 'i.pinimg.com']
-    }
-
+    },
+    output: 'standalone'
 };
 
 export default nextConfig;
